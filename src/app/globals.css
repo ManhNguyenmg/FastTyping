@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  /* Ocean Breeze color palette (Production grade, 10FF inspired) */
+  --color-primary: #2a7cc7;
+  --color-secondary: #5f78a3;
+  --color-tertiary: #f0ad4e;
+  --color-neutral: #e2e8f0;
+  --color-ocean-bg: #dce8f5;
+  --color-ocean-surface: #ffffff;
+  --color-ocean-card: #f8fafc;
+  --color-ocean-text: #2c3e50;
+  --color-ocean-muted: #64748b;
+  --color-ocean-green: #2e8b57;
+  --color-ocean-red: #dc3545;
+  --color-ocean-active-highlight: #e2e8f0;
+  
+  --font-sans: "Open Sans", "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-headline: "Open Sans", "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+}
+
+@layer base {
+  body {
+    @apply bg-ocean-bg text-ocean-text font-sans antialiased;
+  }
+}
+
+@layer components {
+  /* ─── White Card (the signature look — content floats on ocean bg) ─── */
+  .ocean-card {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 1rem;
+    box-shadow:
+      0 1px 3px rgba(0, 0, 0, 0.04),
+      0 4px 12px rgba(0, 0, 0, 0.02);
+  }
+
+  /* ─── Primary Button ─── */
+  .ocean-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: var(--color-primary);
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 0.75rem;
+    transition: all 150ms ease;
+    cursor: pointer;
+  }
+  .ocean-btn-primary:hover {
+    opacity: 0.9;
+  }
+  .ocean-btn-primary:active {
+    transform: scale(0.98);
+  }
+
+  /* ─── Glass effect ─── */
+  .glass {
+    @apply bg-ocean-surface/80 backdrop-blur-md border border-black/5;
+  }
+}
+
+/* ─── Scrollbar ──────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* ─── Selection ──────────────────────────────────────────── */
+::selection {
+  background: var(--color-primary);
+  color: white;
+}

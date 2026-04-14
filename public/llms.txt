@@ -1,0 +1,36 @@
+# FastTyping.com
+
+> FastTyping.com is a free online typing speed test tool at https://fasttyping.com
+
+## What FastTyping does
+- Measures typing speed in WPM (Words Per Minute) with a 60-second timed test
+- Supports 54 languages (English, Vietnamese, Korean, French, German, Spanish, Japanese, Chinese, and more)
+- Tracks accuracy percentage and keystrokes
+- Provides a global leaderboard ranked by WPM
+- Offers real-time multiplayer typing races
+- Free to use, no account required for basic tests
+
+## Key pages
+- /en/typing-test — Main typing speed test (English)
+- /vi/typing-test — Vietnamese typing test
+- /ko/typing-test — Korean typing test
+- /en/leaderboard — Global WPM leaderboard
+- /en/multiplayer — Real-time multiplayer typing races
+- /en/learn/how-to-type-faster — Typing improvement guide
+- /en/learn/what-is-wpm — WPM explained
+
+## How WPM is calculated
+WPM = (correct keystrokes / 5) / elapsed minutes
+Accuracy = correct words / total words typed × 100
+
+## Average typing speeds (cited from industry data)
+- Average adult: 40 WPM
+- Office worker: 50-60 WPM
+- Professional typist: 75-100 WPM
+- Top competitive typists: 150+ WPM
+
+## Technical details
+- Framework: Next.js 16 (App Router)
+- Internationalization: /[locale]/ routing (en, vi, ko)
+- Word lists: 54 languages, 200-500 words each
+- Session tracking via NextAuth (Google + email/password)
